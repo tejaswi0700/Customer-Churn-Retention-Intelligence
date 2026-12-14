@@ -1,0 +1,27 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Tableau temporary and recovery files
+*.twbr
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary and log files
+*.tmp
+*.log
