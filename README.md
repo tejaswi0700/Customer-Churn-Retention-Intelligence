@@ -9,9 +9,14 @@ Tableau dashboards, machine learning-based churn predictions,
 and scenario-based retention campaign simulations to support
 data-driven customer retention decisions.
 
-## Live Application
+## Live Application & Interactive Dashboards
 
-[Launch ChurnLens – Streamlit Application](https://churnlens-retention.streamlit.app)
+Explore ChurnLens through the following deployed deliverables:
+
+| Deliverable | Description | Access |
+|---|---|---|
+| Streamlit Application | Interactive churn predictions, model evaluation, and retention campaign simulation | [Launch ChurnLens](https://churnlens-retention.streamlit.app) |
+| Tableau Public Dashboards | Historical customer churn analysis, revenue impact, service adoption, and customer segmentation | [Explore Tableau Dashboards](https://public.tableau.com/app/profile/tejaswi.d1925/viz/ChurnLensDashboard/Overview) |
 
 ---
 
