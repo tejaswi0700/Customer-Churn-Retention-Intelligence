@@ -505,62 +505,62 @@ across both dashboards.
 Historical customer churn KPIs and customer segment
 churn analysis.
 
-![Historical Customer Insights](screenshots/01_overview.webp)
+![Historical Customer Insights](screenshots/01_overview.png)
 
 Machine learning prediction summaries, model agreement,
 and feature importance.
 
-![Machine Learning Predictions](screenshots/02_overview_ml.webp)
+![Machine Learning Predictions](screenshots/02_overview_ml.png)
 
 ### 14.2 Batch Customer Churn Prediction
 
 CSV upload, dataset validation, feature preparation,
 and customer-level churn prediction results.
 
-![Batch Customer Churn Prediction](screenshots/03_batch_prediction.webp)
+![Batch Customer Churn Prediction](screenshots/03_batch_prediction.png)
 
 ### 14.3 Individual Customer Prediction
 
 Interactive customer inputs, model-specific churn
 probabilities, and classification outcomes.
 
-![Individual Customer Prediction](screenshots/04_individual_prediction.webp)
+![Individual Customer Prediction](screenshots/04_individual_prediction.png)
 
 ### 14.4 Retention Insights
 
 Configurable retention campaign assumptions and
 model-level financial impact.
 
-![Retention Campaign Simulation](screenshots/05_retention_insights.webp)
+![Retention Campaign Simulation](screenshots/05_retention_insights.png)
 
 Financial impact comparison and business interpretation
 based on simulated campaign outcomes.
 
-![Retention Financial Impact](screenshots/06_retention_financial_impact.webp)
+![Retention Financial Impact](screenshots/06_retention_financial_impact.png)
 
 ### 14.5 Model Performance
 
 Classification metrics, selected thresholds, and
 confusion matrix comparison.
 
-![Model Performance Comparison](screenshots/07_model_performance.webp)
+![Model Performance Comparison](screenshots/07_model_performance.png)
 
 ROC curves, precision-recall curves, and model
 performance interpretation.
 
-![Model Evaluation Curves](screenshots/08_model_evaluation_curves.webp)
+![Model Evaluation Curves](screenshots/08_model_evaluation_curves.png)
 
 ### 14.6 Tableau — Customer Churn Overview
 
 Historical customer churn and revenue intelligence.
 
-![Tableau Customer Churn Overview](screenshots/09_tableau_overview.webp)
+![Tableau Customer Churn Overview](screenshots/09_tableau_overview.png)
 
 ### 14.7 Tableau — Customer Churn Drivers
 
 Detailed customer segment churn and revenue analysis.
 
-![Tableau Customer Churn Drivers](screenshots/10_tableau_churn_drivers.webp)
+![Tableau Customer Churn Drivers](screenshots/10_tableau_churn_drivers.png)
 
 ## 15. Repository Structure
 
